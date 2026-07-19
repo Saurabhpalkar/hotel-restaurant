@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Hemant",
+  "description": "Premium luxury website for Hotel Hemant in Mahad, Maharashtra, featuring room bookings, multi-cuisine restaurant details, and nearby tourist attractions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
